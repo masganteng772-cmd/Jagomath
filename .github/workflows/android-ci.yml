@@ -61,7 +61,7 @@ jobs:
         run: gradle :app:assembleDebug --stacktrace
 
       - name: Upload Debug APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: eq-math-debug-apk
           path: app/build/outputs/apk/debug/*.apk
@@ -69,7 +69,7 @@ jobs:
 
       - name: Upload Test & Lint Reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ci-reports
           path: |
