@@ -209,7 +209,7 @@ jobs:
           ls -lh release-dist
 
       - name: Upload APK build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: eq-math-release-${{ needs.resolve-tag.outputs.release_tag }}
           path: release-dist/*
